@@ -12,7 +12,7 @@ pinned: false
 
 A daily watchlist that flags unusual trading volume on the Indonesia Stock Exchange (IDX) and compares each stock's valuation with its peers. Built for a Sectors hackathon using the [Sectors API](https://sectors.app).
 
-**Live demo:** https://anomali-idx.vercel.app (the server may take a minute to wake up)
+> **Status:** the live demo is offline because the Sectors API used by this project is no longer available. The screenshot below shows the app while it was running.
 
 <img src="web/screenshots/desktop.png" alt="Watchlist and stock detail view" width="600">
 
@@ -50,6 +50,8 @@ app.py      earlier Streamlit version of the UI
 ```
 
 ## Run locally
+
+> Fetching data needs a working Sectors API, so the app cannot load new data at the moment. The unit tests still run without it.
 
 Requirements: Python 3.11+, Node.js 20.19+ or 22.12+, and a Sectors API key.
 
