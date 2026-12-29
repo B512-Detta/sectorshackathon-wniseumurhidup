@@ -7,3 +7,4 @@ data/cache/
 data/sectors.db
 __pycache__/
 .venv/
+.DS_Store
