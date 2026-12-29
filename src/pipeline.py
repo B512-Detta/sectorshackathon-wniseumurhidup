@@ -128,6 +128,8 @@ def build_watchlist(client: SectorsClient | None = None, progress: Callable[[str
     frame = pd.DataFrame(rows)
     frame["divergence_pct"] = None
     for sub, group in frame.groupby("subsector"):
+        if sub == "-":
+            continue
         for idx, row in group.iterrows():
             peers = group.drop(idx)["ret_1d"].tolist()
             frame.at[idx, "divergence_pct"] = scoring.divergence_pct(row["ret_1d"], peers)
